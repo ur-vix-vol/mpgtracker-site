@@ -1,0 +1,141 @@
+:root {
+  --accent: #1f9e89;
+  --accent-soft: rgba(31, 158, 137, 0.12);
+  --bg: #f6f7f8;
+  --card: #ffffff;
+  --text: #16191d;
+  --muted: #5e6670;
+  --line: #e3e6ea;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #4ac7a6;
+    --accent-soft: rgba(74, 199, 166, 0.14);
+    --bg: #0f1214;
+    --card: #181c1f;
+    --text: #eef1f3;
+    --muted: #9aa3ab;
+    --line: #2a3035;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent); }
+
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0;
+  font-size: 15px;
+}
+
+nav .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 650;
+  color: var(--text);
+  text-decoration: none;
+  margin-right: auto;
+}
+
+nav .brand img { width: 28px; height: 28px; border-radius: 7px; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { color: var(--text); }
+
+.hero {
+  text-align: center;
+  padding: 56px 0 40px;
+}
+
+.hero img {
+  width: 112px;
+  height: 112px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  font-size: 40px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 24px 0 12px;
+}
+
+.lede {
+  font-size: 20px;
+  color: var(--muted);
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+.pill {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+  margin: 24px 0 48px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.card h3 { margin: 0 0 6px; font-size: 17px; }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+
+.doc {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 8px 28px 24px;
+  margin: 24px 0 48px;
+}
+
+.doc h1 { font-size: 30px; margin-top: 24px; }
+.doc h2 { font-size: 20px; margin: 28px 0 6px; }
+.doc .updated { color: var(--muted); font-size: 14px; margin-top: -4px; }
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 24px 0 40px;
+  color: var(--muted);
+  font-size: 14px;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+footer a { color: var(--muted); }
